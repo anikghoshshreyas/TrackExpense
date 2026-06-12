@@ -304,7 +304,7 @@ const Sidebar = ({ user, isCollapsed, setIsCollapsed }) => {
                 <div className={sidebarStyles.mobileFooter}>
                   <Link
                     onClick={() => setMobileOpen(false)}
-                    to="https://www.hexagondigitalservices.com/contact"
+                    to="https://cdn.prod.website-files.com/5ec6a20095cdf182f108f666/5f7c91808d6e37153030e743_Meme%2019.webp"
                     className={sidebarStyles.mobileFooterLink}
                   >
                     <HelpCircle size={20} className=" text-gray-500" />
