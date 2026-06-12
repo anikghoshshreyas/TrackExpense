@@ -4,7 +4,7 @@ import { useNavigate, Link } from "react-router-dom";
 import axios from "axios";
 import { ArrowLeft, Eye, EyeOff, Lock, Mail, User } from "lucide-react";
 
-const Signup = ({ API_URL = "https://trackexpense-rhuq.onrender.com/", onSignup }) => {
+const Signup = ({ API_URL = "https://trackexpense-rhuq.onrender.com", onSignup }) => {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");

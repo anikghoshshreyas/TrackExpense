@@ -8,7 +8,7 @@ import Income from './pages/Income'
 import Expense from './pages/Expense'
 import Profile from './pages/Profile'
 
-const API_URL = "https://trackexpense-rhuq.onrender.com/";
+const API_URL = "https://trackexpense-rhuq.onrender.com";
 
 const ProtectedRoute = ({user, children}) => {
   const localToken = localStorage.getItem("token");
