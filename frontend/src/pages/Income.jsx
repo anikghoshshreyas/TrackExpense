@@ -10,7 +10,7 @@ import {
   BarChart2, ChevronDown, ChevronUp, Pencil, Trash2, Check, X as XIcon
 } from "lucide-react";
 
-const API = "http://localhost:4000/api";
+const API = "https://trackexpense-rhuq.onrender.com/api";
 
 const getToken = () => localStorage.getItem("token") || sessionStorage.getItem("token");
 const authHeaders = () => ({ Authorization: `Bearer ${getToken()}` });

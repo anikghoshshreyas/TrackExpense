@@ -3,7 +3,7 @@ import { profileStyles } from "../assets/dummyStyles";
 import axios from "axios";
 import { User, Lock, Eye, EyeOff, Check, AlertCircle } from "lucide-react";
 
-const API = "http://localhost:4000/api";
+const API = "https://trackexpense-rhuq.onrender.com/api";
 const getToken = () => localStorage.getItem("token") || sessionStorage.getItem("token");
 const authHeaders = () => ({ Authorization: `Bearer ${getToken()}` });
 
